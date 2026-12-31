@@ -1,0 +1,12 @@
+Nosutaru-dot (M+) font — bundled for the local krabiki GUI
+File: Nosutaru.woff2 (converted from Nosutaru-dotMPlusH-10-Regular.ttf)
+Source: https://logotype.jp/nosutaru-dot.html
+Download: https://logotype.jp/wp-content/uploads/2021/02/Nosutaru-dotMPlusH-10-Regular.zip
+Based on JF Dot M+ (Jikasei Foundry) / M+ fonts.
+
+License (from the font's name table):
+These fonts are free software.
+Unlimited permission is granted to use, copy, and distribute them, with or
+without modification, either commercially or noncommercially.
+THESE FONTS ARE PROVIDED "AS IS" WITHOUT WARRANTY.
+License URL: http://mplus-fonts.osdn.jp/mplus-bitmap-fonts/#license

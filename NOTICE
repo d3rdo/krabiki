@@ -1,0 +1,23 @@
+# NOTICE
+
+**krabiki contributors** — неофициальный сторонний инструмент для русских
+пользовательских синонимов (User Synonyms) WaniKani. Не связан с Tofugu LLC /
+WaniKani, не одобрен и не спонсируется ими. WaniKani является товарным знаком
+Tofugu LLC. Проект некоммерческий, бесплатный и не заменяет подписку WaniKani.
+
+Русские значения подготовлены с использованием «Колобок 400k», v1.0.1 (Rich,
+Yomitan), русская редакция Юрия Каткова, на основе Jitendex Стивена Крауса
+(CC BY-SA 4.0) и словарных данных Electronic Dictionary Research and
+Development Group (JMdict, KANJIDIC2). Значения были отобраны и адаптированы
+к учебным смыслам WaniKani.
+
+Код распространяется по лицензии MIT (см. `LICENSE`); данные — по лицензии
+CC BY-SA 4.0 (см. `DATA_LICENSE.md`); полная атрибуция сторонних источников — в
+`THIRD_PARTY_NOTICES.md`.
+
+**krabiki** is an unofficial third-party tool and is not affiliated with,
+endorsed by, or sponsored by Tofugu LLC or WaniKani. Russian answers were
+prepared using “Колобок 400k” v1.0.1 (Russian edition by Yuri Katkov), based on
+Jitendex by Stephen Kraus (CC BY-SA 4.0) and Electronic Dictionary Research and
+Development Group (JMdict, KANJIDIC2). Code is MIT-licensed; data is
+CC BY-SA 4.0.

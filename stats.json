@@ -1,0 +1,1795 @@
+{
+  "schema": 1,
+  "generated_at": "2026-12-30T12:29:35Z",
+  "snapshot_date": "2026-12-30",
+  "inputs": {
+    "snapshot_dir": "snapshots/2026-12-30",
+    "subjects_normalized_sha256": "336787a5d408705bdc26f1c040124142ef9c1671b748a3a3eaa5b0348124e972",
+    "subjects_stats_sha256": "395c6d9f64836606f880fe5747f37a4c0c53cdaf60063100b059b64ac52237f0",
+    "subjects_data_updated_at": "2026-12-28T02:32:28.410411Z",
+    "sources_lock_sha256": "783874ff87aaee20ab0f9734ab20142c830e8e1d0e5fac1594ae2be502642bbd",
+    "sources": {
+      "kolobok_rich_sha256": "f0e8a6d8823398401994d0c7738aee4dca83b225bf276f9b08282cafbbac68b7",
+      "kolobok_rich_revision": "2026.08.21.0-jp-ru-kolobok-400k-v1.0.1-tags-ru-v1",
+      "jmdict_e_sha256": "2c0cb0f0deaae6dd70afb8d16f78ed105350ca6604f90ec35831e760372b1198",
+      "jmdict_created": "2026-12-30",
+      "warodai_sha256": "185b4b418566b5c277ff94853bfbfc9a00e3894ab798b81a631635e528b12385",
+      "warodai_build_date": "2026-10-22",
+      "kanjidic2_sha256": "5a9e462c2f4ea3509ce43571b26b1a24a3afb364e91191a5ba86d8c38a290e47",
+      "kanjidic2_database_version": "2026-364"
+    },
+    "coverage_details_sha256": "a2722ff5218a52e75970c5c96a2395485d41aa1e63ec48aecd6a9220d6c269e0",
+    "coverage_details_file": "snapshots/2026-12-30/coverage-details.jsonl"
+  },
+  "coverage": {
+    "total": 6836,
+    "classes": {
+      "direct": 6564,
+      "redirect": 6,
+      "normalize": 191,
+      "jmdict_variant": 8,
+      "warodai_exact": 2,
+      "reading_only": 10,
+      "spelling_only": 2,
+      "no_candidate": 53
+    },
+    "shares": {
+      "direct": 0.9602106495026331,
+      "redirect": 0.0008777062609713282,
+      "normalize": 0.02794031597425395,
+      "jmdict_variant": 0.0011702750146284377,
+      "warodai_exact": 0.0002925687536571094,
+      "reading_only": 0.001462843768285547,
+      "spelling_only": 0.0002925687536571094,
+      "no_candidate": 0.0077530719719134
+    },
+    "trusted_candidates": 6771,
+    "trusted_share": 0.9904915155061439,
+    "with_reading_only": 6781,
+    "with_reading_only_share": 0.9919543592744295,
+    "with_any_weak": 6783,
+    "with_any_weak_share": 0.9922469280280866,
+    "normalize_breakdown": {
+      "edge_marker": 71,
+      "suru_stem": 120
+    },
+    "multi_sequence": {
+      "direct": 25,
+      "normalize": 1,
+      "jmdict_variant": 1,
+      "reading_only": 5
+    },
+    "by_type": {
+      "vocabulary": {
+        "total": 6776,
+        "classes": {
+          "direct": 6512,
+          "redirect": 6,
+          "normalize": 191,
+          "jmdict_variant": 0,
+          "warodai_exact": 2,
+          "reading_only": 10,
+          "spelling_only": 2,
+          "no_candidate": 53
+        },
+        "shares": {
+          "direct": 0.961038961038961,
+          "redirect": 0.0008854781582054309,
+          "normalize": 0.02818772136953955,
+          "jmdict_variant": 0.0,
+          "warodai_exact": 0.00029515938606847696,
+          "reading_only": 0.0014757969303423849,
+          "spelling_only": 0.00029515938606847696,
+          "no_candidate": 0.00782172373081464
+        },
+        "trusted_candidates": 6711,
+        "trusted_share": 0.9904073199527745
+      },
+      "kana_vocabulary": {
+        "total": 60,
+        "classes": {
+          "direct": 52,
+          "redirect": 0,
+          "normalize": 0,
+          "jmdict_variant": 8,
+          "warodai_exact": 0,
+          "reading_only": 0,
+          "spelling_only": 0,
+          "no_candidate": 0
+        },
+        "shares": {
+          "direct": 0.8666666666666667,
+          "redirect": 0.0,
+          "normalize": 0.0,
+          "jmdict_variant": 0.13333333333333333,
+          "warodai_exact": 0.0,
+          "reading_only": 0.0,
+          "spelling_only": 0.0,
+          "no_candidate": 0.0
+        },
+        "trusted_candidates": 60,
+        "trusted_share": 1.0
+      }
+    },
+    "per_level": {
+      "1": {
+        "subjects": {
+          "radicals": 25,
+          "kanji": 18,
+          "vocabulary": 37,
+          "kana_vocabulary": 0,
+          "total": 80
+        },
+        "lexical": {
+          "direct": 36,
+          "redirect": 0,
+          "normalize": 0,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 1,
+          "spelling_only": 0,
+          "no_candidate": 0,
+          "total": 37,
+          "trusted_candidates": 36
+        },
+        "kanjidic2": {
+          "total": 18,
+          "found": 18,
+          "missing": 0
+        }
+      },
+      "2": {
+        "subjects": {
+          "radicals": 33,
+          "kanji": 35,
+          "vocabulary": 77,
+          "kana_vocabulary": 2,
+          "total": 147
+        },
+        "lexical": {
+          "direct": 77,
+          "redirect": 0,
+          "normalize": 2,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 0,
+          "spelling_only": 0,
+          "no_candidate": 0,
+          "total": 79,
+          "trusted_candidates": 79
+        },
+        "kanjidic2": {
+          "total": 35,
+          "found": 34,
+          "missing": 1
+        }
+      },
+      "3": {
+        "subjects": {
+          "radicals": 27,
+          "kanji": 30,
+          "vocabulary": 67,
+          "kana_vocabulary": 6,
+          "total": 130
+        },
+        "lexical": {
+          "direct": 63,
+          "redirect": 0,
+          "normalize": 2,
+          "jmdict_variant": 1,
+          "warodai_exact": 1,
+          "reading_only": 2,
+          "spelling_only": 0,
+          "no_candidate": 4,
+          "total": 73,
+          "trusted_candidates": 67
+        },
+        "kanjidic2": {
+          "total": 30,
+          "found": 30,
+          "missing": 0
+        }
+      },
+      "4": {
+        "subjects": {
+          "radicals": 37,
+          "kanji": 40,
+          "vocabulary": 107,
+          "kana_vocabulary": 7,
+          "total": 191
+        },
+        "lexical": {
+          "direct": 112,
+          "redirect": 0,
+          "normalize": 0,
+          "jmdict_variant": 1,
+          "warodai_exact": 0,
+          "reading_only": 0,
+          "spelling_only": 0,
+          "no_candidate": 1,
+          "total": 114,
+          "trusted_candidates": 113
+        },
+        "kanjidic2": {
+          "total": 40,
+          "found": 40,
+          "missing": 0
+        }
+      },
+      "5": {
+        "subjects": {
+          "radicals": 29,
+          "kanji": 46,
+          "vocabulary": 132,
+          "kana_vocabulary": 6,
+          "total": 213
+        },
+        "lexical": {
+          "direct": 132,
+          "redirect": 0,
+          "normalize": 4,
+          "jmdict_variant": 2,
+          "warodai_exact": 0,
+          "reading_only": 0,
+          "spelling_only": 0,
+          "no_candidate": 0,
+          "total": 138,
+          "trusted_candidates": 138
+        },
+        "kanjidic2": {
+          "total": 46,
+          "found": 46,
+          "missing": 0
+        }
+      },
+      "6": {
+        "subjects": {
+          "radicals": 21,
+          "kanji": 36,
+          "vocabulary": 119,
+          "kana_vocabulary": 7,
+          "total": 183
+        },
+        "lexical": {
+          "direct": 122,
+          "redirect": 0,
+          "normalize": 1,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 0,
+          "spelling_only": 0,
+          "no_candidate": 3,
+          "total": 126,
+          "trusted_candidates": 123
+        },
+        "kanjidic2": {
+          "total": 36,
+          "found": 36,
+          "missing": 0
+        }
+      },
+      "7": {
+        "subjects": {
+          "radicals": 20,
+          "kanji": 37,
+          "vocabulary": 122,
+          "kana_vocabulary": 2,
+          "total": 181
+        },
+        "lexical": {
+          "direct": 113,
+          "redirect": 0,
+          "normalize": 8,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 0,
+          "spelling_only": 0,
+          "no_candidate": 3,
+          "total": 124,
+          "trusted_candidates": 121
+        },
+        "kanjidic2": {
+          "total": 37,
+          "found": 37,
+          "missing": 0
+        }
+      },
+      "8": {
+        "subjects": {
+          "radicals": 14,
+          "kanji": 34,
+          "vocabulary": 127,
+          "kana_vocabulary": 6,
+          "total": 181
+        },
+        "lexical": {
+          "direct": 128,
+          "redirect": 0,
+          "normalize": 3,
+          "jmdict_variant": 2,
+          "warodai_exact": 0,
+          "reading_only": 0,
+          "spelling_only": 0,
+          "no_candidate": 0,
+          "total": 133,
+          "trusted_candidates": 133
+        },
+        "kanjidic2": {
+          "total": 34,
+          "found": 34,
+          "missing": 0
+        }
+      },
+      "9": {
+        "subjects": {
+          "radicals": 19,
+          "kanji": 41,
+          "vocabulary": 138,
+          "kana_vocabulary": 5,
+          "total": 203
+        },
+        "lexical": {
+          "direct": 136,
+          "redirect": 0,
+          "normalize": 4,
+          "jmdict_variant": 1,
+          "warodai_exact": 0,
+          "reading_only": 0,
+          "spelling_only": 1,
+          "no_candidate": 1,
+          "total": 143,
+          "trusted_candidates": 141
+        },
+        "kanjidic2": {
+          "total": 41,
+          "found": 41,
+          "missing": 0
+        }
+      },
+      "10": {
+        "subjects": {
+          "radicals": 17,
+          "kanji": 43,
+          "vocabulary": 146,
+          "kana_vocabulary": 7,
+          "total": 213
+        },
+        "lexical": {
+          "direct": 149,
+          "redirect": 0,
+          "normalize": 4,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 0,
+          "spelling_only": 0,
+          "no_candidate": 0,
+          "total": 153,
+          "trusted_candidates": 153
+        },
+        "kanjidic2": {
+          "total": 43,
+          "found": 43,
+          "missing": 0
+        }
+      },
+      "11": {
+        "subjects": {
+          "radicals": 14,
+          "kanji": 39,
+          "vocabulary": 139,
+          "kana_vocabulary": 0,
+          "total": 192
+        },
+        "lexical": {
+          "direct": 130,
+          "redirect": 0,
+          "normalize": 8,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 0,
+          "spelling_only": 0,
+          "no_candidate": 1,
+          "total": 139,
+          "trusted_candidates": 138
+        },
+        "kanjidic2": {
+          "total": 39,
+          "found": 39,
+          "missing": 0
+        }
+      },
+      "12": {
+        "subjects": {
+          "radicals": 12,
+          "kanji": 40,
+          "vocabulary": 148,
+          "kana_vocabulary": 1,
+          "total": 201
+        },
+        "lexical": {
+          "direct": 142,
+          "redirect": 0,
+          "normalize": 4,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 0,
+          "spelling_only": 0,
+          "no_candidate": 3,
+          "total": 149,
+          "trusted_candidates": 146
+        },
+        "kanjidic2": {
+          "total": 40,
+          "found": 40,
+          "missing": 0
+        }
+      },
+      "13": {
+        "subjects": {
+          "radicals": 15,
+          "kanji": 35,
+          "vocabulary": 126,
+          "kana_vocabulary": 2,
+          "total": 178
+        },
+        "lexical": {
+          "direct": 120,
+          "redirect": 0,
+          "normalize": 5,
+          "jmdict_variant": 0,
+          "warodai_exact": 1,
+          "reading_only": 0,
+          "spelling_only": 0,
+          "no_candidate": 2,
+          "total": 128,
+          "trusted_candidates": 126
+        },
+        "kanjidic2": {
+          "total": 35,
+          "found": 35,
+          "missing": 0
+        }
+      },
+      "14": {
+        "subjects": {
+          "radicals": 7,
+          "kanji": 33,
+          "vocabulary": 130,
+          "kana_vocabulary": 0,
+          "total": 170
+        },
+        "lexical": {
+          "direct": 121,
+          "redirect": 0,
+          "normalize": 9,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 0,
+          "spelling_only": 0,
+          "no_candidate": 0,
+          "total": 130,
+          "trusted_candidates": 130
+        },
+        "kanjidic2": {
+          "total": 33,
+          "found": 33,
+          "missing": 0
+        }
+      },
+      "15": {
+        "subjects": {
+          "radicals": 9,
+          "kanji": 38,
+          "vocabulary": 126,
+          "kana_vocabulary": 2,
+          "total": 175
+        },
+        "lexical": {
+          "direct": 123,
+          "redirect": 0,
+          "normalize": 3,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 0,
+          "spelling_only": 0,
+          "no_candidate": 2,
+          "total": 128,
+          "trusted_candidates": 126
+        },
+        "kanjidic2": {
+          "total": 38,
+          "found": 38,
+          "missing": 0
+        }
+      },
+      "16": {
+        "subjects": {
+          "radicals": 5,
+          "kanji": 33,
+          "vocabulary": 134,
+          "kana_vocabulary": 1,
+          "total": 173
+        },
+        "lexical": {
+          "direct": 129,
+          "redirect": 0,
+          "normalize": 6,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 0,
+          "spelling_only": 0,
+          "no_candidate": 0,
+          "total": 135,
+          "trusted_candidates": 135
+        },
+        "kanjidic2": {
+          "total": 33,
+          "found": 33,
+          "missing": 0
+        }
+      },
+      "17": {
+        "subjects": {
+          "radicals": 8,
+          "kanji": 35,
+          "vocabulary": 124,
+          "kana_vocabulary": 1,
+          "total": 168
+        },
+        "lexical": {
+          "direct": 125,
+          "redirect": 0,
+          "normalize": 0,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 0,
+          "spelling_only": 0,
+          "no_candidate": 0,
+          "total": 125,
+          "trusted_candidates": 125
+        },
+        "kanjidic2": {
+          "total": 35,
+          "found": 35,
+          "missing": 0
+        }
+      },
+      "18": {
+        "subjects": {
+          "radicals": 8,
+          "kanji": 31,
+          "vocabulary": 125,
+          "kana_vocabulary": 1,
+          "total": 165
+        },
+        "lexical": {
+          "direct": 121,
+          "redirect": 0,
+          "normalize": 3,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 0,
+          "spelling_only": 0,
+          "no_candidate": 2,
+          "total": 126,
+          "trusted_candidates": 124
+        },
+        "kanjidic2": {
+          "total": 31,
+          "found": 31,
+          "missing": 0
+        }
+      },
+      "19": {
+        "subjects": {
+          "radicals": 6,
+          "kanji": 32,
+          "vocabulary": 122,
+          "kana_vocabulary": 0,
+          "total": 160
+        },
+        "lexical": {
+          "direct": 116,
+          "redirect": 0,
+          "normalize": 2,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 0,
+          "spelling_only": 0,
+          "no_candidate": 4,
+          "total": 122,
+          "trusted_candidates": 118
+        },
+        "kanjidic2": {
+          "total": 32,
+          "found": 32,
+          "missing": 0
+        }
+      },
+      "20": {
+        "subjects": {
+          "radicals": 6,
+          "kanji": 32,
+          "vocabulary": 123,
+          "kana_vocabulary": 0,
+          "total": 161
+        },
+        "lexical": {
+          "direct": 121,
+          "redirect": 0,
+          "normalize": 1,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 1,
+          "spelling_only": 0,
+          "no_candidate": 0,
+          "total": 123,
+          "trusted_candidates": 122
+        },
+        "kanjidic2": {
+          "total": 32,
+          "found": 32,
+          "missing": 0
+        }
+      },
+      "21": {
+        "subjects": {
+          "radicals": 8,
+          "kanji": 35,
+          "vocabulary": 111,
+          "kana_vocabulary": 0,
+          "total": 154
+        },
+        "lexical": {
+          "direct": 104,
+          "redirect": 0,
+          "normalize": 7,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 0,
+          "spelling_only": 0,
+          "no_candidate": 0,
+          "total": 111,
+          "trusted_candidates": 111
+        },
+        "kanjidic2": {
+          "total": 35,
+          "found": 35,
+          "missing": 0
+        }
+      },
+      "22": {
+        "subjects": {
+          "radicals": 10,
+          "kanji": 38,
+          "vocabulary": 129,
+          "kana_vocabulary": 0,
+          "total": 177
+        },
+        "lexical": {
+          "direct": 122,
+          "redirect": 0,
+          "normalize": 7,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 0,
+          "spelling_only": 0,
+          "no_candidate": 0,
+          "total": 129,
+          "trusted_candidates": 129
+        },
+        "kanjidic2": {
+          "total": 38,
+          "found": 38,
+          "missing": 0
+        }
+      },
+      "23": {
+        "subjects": {
+          "radicals": 7,
+          "kanji": 36,
+          "vocabulary": 121,
+          "kana_vocabulary": 0,
+          "total": 164
+        },
+        "lexical": {
+          "direct": 115,
+          "redirect": 0,
+          "normalize": 6,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 0,
+          "spelling_only": 0,
+          "no_candidate": 0,
+          "total": 121,
+          "trusted_candidates": 121
+        },
+        "kanjidic2": {
+          "total": 36,
+          "found": 36,
+          "missing": 0
+        }
+      },
+      "24": {
+        "subjects": {
+          "radicals": 8,
+          "kanji": 35,
+          "vocabulary": 142,
+          "kana_vocabulary": 0,
+          "total": 185
+        },
+        "lexical": {
+          "direct": 131,
+          "redirect": 0,
+          "normalize": 10,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 0,
+          "spelling_only": 0,
+          "no_candidate": 1,
+          "total": 142,
+          "trusted_candidates": 141
+        },
+        "kanjidic2": {
+          "total": 35,
+          "found": 35,
+          "missing": 0
+        }
+      },
+      "25": {
+        "subjects": {
+          "radicals": 6,
+          "kanji": 37,
+          "vocabulary": 123,
+          "kana_vocabulary": 1,
+          "total": 167
+        },
+        "lexical": {
+          "direct": 116,
+          "redirect": 0,
+          "normalize": 5,
+          "jmdict_variant": 1,
+          "warodai_exact": 0,
+          "reading_only": 1,
+          "spelling_only": 0,
+          "no_candidate": 1,
+          "total": 124,
+          "trusted_candidates": 122
+        },
+        "kanjidic2": {
+          "total": 37,
+          "found": 37,
+          "missing": 0
+        }
+      },
+      "26": {
+        "subjects": {
+          "radicals": 6,
+          "kanji": 34,
+          "vocabulary": 130,
+          "kana_vocabulary": 0,
+          "total": 170
+        },
+        "lexical": {
+          "direct": 126,
+          "redirect": 0,
+          "normalize": 4,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 0,
+          "spelling_only": 0,
+          "no_candidate": 0,
+          "total": 130,
+          "trusted_candidates": 130
+        },
+        "kanjidic2": {
+          "total": 34,
+          "found": 34,
+          "missing": 0
+        }
+      },
+      "27": {
+        "subjects": {
+          "radicals": 7,
+          "kanji": 28,
+          "vocabulary": 111,
+          "kana_vocabulary": 0,
+          "total": 146
+        },
+        "lexical": {
+          "direct": 102,
+          "redirect": 1,
+          "normalize": 6,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 0,
+          "spelling_only": 0,
+          "no_candidate": 2,
+          "total": 111,
+          "trusted_candidates": 109
+        },
+        "kanjidic2": {
+          "total": 28,
+          "found": 28,
+          "missing": 0
+        }
+      },
+      "28": {
+        "subjects": {
+          "radicals": 7,
+          "kanji": 35,
+          "vocabulary": 131,
+          "kana_vocabulary": 0,
+          "total": 173
+        },
+        "lexical": {
+          "direct": 128,
+          "redirect": 0,
+          "normalize": 3,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 0,
+          "spelling_only": 0,
+          "no_candidate": 0,
+          "total": 131,
+          "trusted_candidates": 131
+        },
+        "kanjidic2": {
+          "total": 35,
+          "found": 35,
+          "missing": 0
+        }
+      },
+      "29": {
+        "subjects": {
+          "radicals": 6,
+          "kanji": 35,
+          "vocabulary": 122,
+          "kana_vocabulary": 0,
+          "total": 163
+        },
+        "lexical": {
+          "direct": 117,
+          "redirect": 0,
+          "normalize": 2,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 1,
+          "spelling_only": 0,
+          "no_candidate": 2,
+          "total": 122,
+          "trusted_candidates": 119
+        },
+        "kanjidic2": {
+          "total": 35,
+          "found": 35,
+          "missing": 0
+        }
+      },
+      "30": {
+        "subjects": {
+          "radicals": 5,
+          "kanji": 33,
+          "vocabulary": 115,
+          "kana_vocabulary": 1,
+          "total": 154
+        },
+        "lexical": {
+          "direct": 110,
+          "redirect": 1,
+          "normalize": 5,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 0,
+          "spelling_only": 0,
+          "no_candidate": 0,
+          "total": 116,
+          "trusted_candidates": 116
+        },
+        "kanjidic2": {
+          "total": 33,
+          "found": 33,
+          "missing": 0
+        }
+      },
+      "31": {
+        "subjects": {
+          "radicals": 6,
+          "kanji": 38,
+          "vocabulary": 115,
+          "kana_vocabulary": 0,
+          "total": 159
+        },
+        "lexical": {
+          "direct": 109,
+          "redirect": 1,
+          "normalize": 4,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 0,
+          "spelling_only": 0,
+          "no_candidate": 1,
+          "total": 115,
+          "trusted_candidates": 114
+        },
+        "kanjidic2": {
+          "total": 38,
+          "found": 38,
+          "missing": 0
+        }
+      },
+      "32": {
+        "subjects": {
+          "radicals": 6,
+          "kanji": 35,
+          "vocabulary": 122,
+          "kana_vocabulary": 0,
+          "total": 163
+        },
+        "lexical": {
+          "direct": 118,
+          "redirect": 1,
+          "normalize": 3,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 0,
+          "spelling_only": 0,
+          "no_candidate": 0,
+          "total": 122,
+          "trusted_candidates": 122
+        },
+        "kanjidic2": {
+          "total": 35,
+          "found": 35,
+          "missing": 0
+        }
+      },
+      "33": {
+        "subjects": {
+          "radicals": 7,
+          "kanji": 34,
+          "vocabulary": 116,
+          "kana_vocabulary": 0,
+          "total": 157
+        },
+        "lexical": {
+          "direct": 112,
+          "redirect": 0,
+          "normalize": 4,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 0,
+          "spelling_only": 0,
+          "no_candidate": 0,
+          "total": 116,
+          "trusted_candidates": 116
+        },
+        "kanjidic2": {
+          "total": 34,
+          "found": 34,
+          "missing": 0
+        }
+      },
+      "34": {
+        "subjects": {
+          "radicals": 5,
+          "kanji": 33,
+          "vocabulary": 119,
+          "kana_vocabulary": 0,
+          "total": 157
+        },
+        "lexical": {
+          "direct": 114,
+          "redirect": 0,
+          "normalize": 4,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 0,
+          "spelling_only": 0,
+          "no_candidate": 1,
+          "total": 119,
+          "trusted_candidates": 118
+        },
+        "kanjidic2": {
+          "total": 33,
+          "found": 33,
+          "missing": 0
+        }
+      },
+      "35": {
+        "subjects": {
+          "radicals": 5,
+          "kanji": 38,
+          "vocabulary": 118,
+          "kana_vocabulary": 0,
+          "total": 161
+        },
+        "lexical": {
+          "direct": 112,
+          "redirect": 0,
+          "normalize": 5,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 0,
+          "spelling_only": 0,
+          "no_candidate": 1,
+          "total": 118,
+          "trusted_candidates": 117
+        },
+        "kanjidic2": {
+          "total": 38,
+          "found": 38,
+          "missing": 0
+        }
+      },
+      "36": {
+        "subjects": {
+          "radicals": 3,
+          "kanji": 38,
+          "vocabulary": 113,
+          "kana_vocabulary": 1,
+          "total": 155
+        },
+        "lexical": {
+          "direct": 111,
+          "redirect": 0,
+          "normalize": 3,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 0,
+          "spelling_only": 0,
+          "no_candidate": 0,
+          "total": 114,
+          "trusted_candidates": 114
+        },
+        "kanjidic2": {
+          "total": 38,
+          "found": 38,
+          "missing": 0
+        }
+      },
+      "37": {
+        "subjects": {
+          "radicals": 6,
+          "kanji": 36,
+          "vocabulary": 120,
+          "kana_vocabulary": 0,
+          "total": 162
+        },
+        "lexical": {
+          "direct": 115,
+          "redirect": 0,
+          "normalize": 5,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 0,
+          "spelling_only": 0,
+          "no_candidate": 0,
+          "total": 120,
+          "trusted_candidates": 120
+        },
+        "kanjidic2": {
+          "total": 36,
+          "found": 36,
+          "missing": 0
+        }
+      },
+      "38": {
+        "subjects": {
+          "radicals": 4,
+          "kanji": 37,
+          "vocabulary": 117,
+          "kana_vocabulary": 0,
+          "total": 158
+        },
+        "lexical": {
+          "direct": 108,
+          "redirect": 0,
+          "normalize": 8,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 0,
+          "spelling_only": 0,
+          "no_candidate": 1,
+          "total": 117,
+          "trusted_candidates": 116
+        },
+        "kanjidic2": {
+          "total": 37,
+          "found": 37,
+          "missing": 0
+        }
+      },
+      "39": {
+        "subjects": {
+          "radicals": 8,
+          "kanji": 34,
+          "vocabulary": 109,
+          "kana_vocabulary": 0,
+          "total": 151
+        },
+        "lexical": {
+          "direct": 102,
+          "redirect": 1,
+          "normalize": 5,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 0,
+          "spelling_only": 0,
+          "no_candidate": 1,
+          "total": 109,
+          "trusted_candidates": 108
+        },
+        "kanjidic2": {
+          "total": 34,
+          "found": 34,
+          "missing": 0
+        }
+      },
+      "40": {
+        "subjects": {
+          "radicals": 5,
+          "kanji": 36,
+          "vocabulary": 135,
+          "kana_vocabulary": 0,
+          "total": 176
+        },
+        "lexical": {
+          "direct": 129,
+          "redirect": 0,
+          "normalize": 6,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 0,
+          "spelling_only": 0,
+          "no_candidate": 0,
+          "total": 135,
+          "trusted_candidates": 135
+        },
+        "kanjidic2": {
+          "total": 36,
+          "found": 36,
+          "missing": 0
+        }
+      },
+      "41": {
+        "subjects": {
+          "radicals": 5,
+          "kanji": 33,
+          "vocabulary": 109,
+          "kana_vocabulary": 0,
+          "total": 147
+        },
+        "lexical": {
+          "direct": 105,
+          "redirect": 1,
+          "normalize": 3,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 0,
+          "spelling_only": 0,
+          "no_candidate": 0,
+          "total": 109,
+          "trusted_candidates": 109
+        },
+        "kanjidic2": {
+          "total": 33,
+          "found": 33,
+          "missing": 0
+        }
+      },
+      "42": {
+        "subjects": {
+          "radicals": 4,
+          "kanji": 33,
+          "vocabulary": 106,
+          "kana_vocabulary": 0,
+          "total": 143
+        },
+        "lexical": {
+          "direct": 104,
+          "redirect": 0,
+          "normalize": 0,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 0,
+          "spelling_only": 0,
+          "no_candidate": 2,
+          "total": 106,
+          "trusted_candidates": 104
+        },
+        "kanjidic2": {
+          "total": 33,
+          "found": 33,
+          "missing": 0
+        }
+      },
+      "43": {
+        "subjects": {
+          "radicals": 3,
+          "kanji": 34,
+          "vocabulary": 110,
+          "kana_vocabulary": 0,
+          "total": 147
+        },
+        "lexical": {
+          "direct": 107,
+          "redirect": 0,
+          "normalize": 2,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 0,
+          "spelling_only": 0,
+          "no_candidate": 1,
+          "total": 110,
+          "trusted_candidates": 109
+        },
+        "kanjidic2": {
+          "total": 34,
+          "found": 34,
+          "missing": 0
+        }
+      },
+      "44": {
+        "subjects": {
+          "radicals": 2,
+          "kanji": 34,
+          "vocabulary": 103,
+          "kana_vocabulary": 0,
+          "total": 139
+        },
+        "lexical": {
+          "direct": 102,
+          "redirect": 0,
+          "normalize": 1,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 0,
+          "spelling_only": 0,
+          "no_candidate": 0,
+          "total": 103,
+          "trusted_candidates": 103
+        },
+        "kanjidic2": {
+          "total": 34,
+          "found": 34,
+          "missing": 0
+        }
+      },
+      "45": {
+        "subjects": {
+          "radicals": 2,
+          "kanji": 34,
+          "vocabulary": 105,
+          "kana_vocabulary": 0,
+          "total": 141
+        },
+        "lexical": {
+          "direct": 103,
+          "redirect": 0,
+          "normalize": 2,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 0,
+          "spelling_only": 0,
+          "no_candidate": 0,
+          "total": 105,
+          "trusted_candidates": 105
+        },
+        "kanjidic2": {
+          "total": 34,
+          "found": 34,
+          "missing": 0
+        }
+      },
+      "46": {
+        "subjects": {
+          "radicals": 1,
+          "kanji": 36,
+          "vocabulary": 104,
+          "kana_vocabulary": 0,
+          "total": 141
+        },
+        "lexical": {
+          "direct": 103,
+          "redirect": 0,
+          "normalize": 1,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 0,
+          "spelling_only": 0,
+          "no_candidate": 0,
+          "total": 104,
+          "trusted_candidates": 104
+        },
+        "kanjidic2": {
+          "total": 36,
+          "found": 36,
+          "missing": 0
+        }
+      },
+      "47": {
+        "subjects": {
+          "radicals": 2,
+          "kanji": 38,
+          "vocabulary": 103,
+          "kana_vocabulary": 0,
+          "total": 143
+        },
+        "lexical": {
+          "direct": 100,
+          "redirect": 0,
+          "normalize": 1,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 1,
+          "spelling_only": 0,
+          "no_candidate": 1,
+          "total": 103,
+          "trusted_candidates": 101
+        },
+        "kanjidic2": {
+          "total": 38,
+          "found": 38,
+          "missing": 0
+        }
+      },
+      "48": {
+        "subjects": {
+          "radicals": 2,
+          "kanji": 36,
+          "vocabulary": 104,
+          "kana_vocabulary": 1,
+          "total": 143
+        },
+        "lexical": {
+          "direct": 105,
+          "redirect": 0,
+          "normalize": 0,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 0,
+          "spelling_only": 0,
+          "no_candidate": 0,
+          "total": 105,
+          "trusted_candidates": 105
+        },
+        "kanjidic2": {
+          "total": 36,
+          "found": 36,
+          "missing": 0
+        }
+      },
+      "49": {
+        "subjects": {
+          "radicals": 3,
+          "kanji": 35,
+          "vocabulary": 108,
+          "kana_vocabulary": 0,
+          "total": 146
+        },
+        "lexical": {
+          "direct": 105,
+          "redirect": 0,
+          "normalize": 3,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 0,
+          "spelling_only": 0,
+          "no_candidate": 0,
+          "total": 108,
+          "trusted_candidates": 108
+        },
+        "kanjidic2": {
+          "total": 35,
+          "found": 35,
+          "missing": 0
+        }
+      },
+      "50": {
+        "subjects": {
+          "radicals": 3,
+          "kanji": 35,
+          "vocabulary": 97,
+          "kana_vocabulary": 0,
+          "total": 135
+        },
+        "lexical": {
+          "direct": 94,
+          "redirect": 0,
+          "normalize": 2,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 0,
+          "spelling_only": 0,
+          "no_candidate": 1,
+          "total": 97,
+          "trusted_candidates": 96
+        },
+        "kanjidic2": {
+          "total": 35,
+          "found": 35,
+          "missing": 0
+        }
+      },
+      "51": {
+        "subjects": {
+          "radicals": 0,
+          "kanji": 34,
+          "vocabulary": 89,
+          "kana_vocabulary": 0,
+          "total": 123
+        },
+        "lexical": {
+          "direct": 86,
+          "redirect": 0,
+          "normalize": 2,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 0,
+          "spelling_only": 0,
+          "no_candidate": 1,
+          "total": 89,
+          "trusted_candidates": 88
+        },
+        "kanjidic2": {
+          "total": 34,
+          "found": 34,
+          "missing": 0
+        }
+      },
+      "52": {
+        "subjects": {
+          "radicals": 1,
+          "kanji": 36,
+          "vocabulary": 104,
+          "kana_vocabulary": 0,
+          "total": 141
+        },
+        "lexical": {
+          "direct": 100,
+          "redirect": 0,
+          "normalize": 1,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 0,
+          "spelling_only": 1,
+          "no_candidate": 2,
+          "total": 104,
+          "trusted_candidates": 101
+        },
+        "kanjidic2": {
+          "total": 36,
+          "found": 36,
+          "missing": 0
+        }
+      },
+      "53": {
+        "subjects": {
+          "radicals": 1,
+          "kanji": 34,
+          "vocabulary": 110,
+          "kana_vocabulary": 0,
+          "total": 145
+        },
+        "lexical": {
+          "direct": 108,
+          "redirect": 0,
+          "normalize": 0,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 1,
+          "spelling_only": 0,
+          "no_candidate": 1,
+          "total": 110,
+          "trusted_candidates": 108
+        },
+        "kanjidic2": {
+          "total": 34,
+          "found": 34,
+          "missing": 0
+        }
+      },
+      "54": {
+        "subjects": {
+          "radicals": 0,
+          "kanji": 35,
+          "vocabulary": 118,
+          "kana_vocabulary": 0,
+          "total": 153
+        },
+        "lexical": {
+          "direct": 117,
+          "redirect": 0,
+          "normalize": 0,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 0,
+          "spelling_only": 0,
+          "no_candidate": 1,
+          "total": 118,
+          "trusted_candidates": 117
+        },
+        "kanjidic2": {
+          "total": 35,
+          "found": 35,
+          "missing": 0
+        }
+      },
+      "55": {
+        "subjects": {
+          "radicals": 2,
+          "kanji": 34,
+          "vocabulary": 84,
+          "kana_vocabulary": 0,
+          "total": 120
+        },
+        "lexical": {
+          "direct": 82,
+          "redirect": 0,
+          "normalize": 0,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 1,
+          "spelling_only": 0,
+          "no_candidate": 1,
+          "total": 84,
+          "trusted_candidates": 82
+        },
+        "kanjidic2": {
+          "total": 34,
+          "found": 34,
+          "missing": 0
+        }
+      },
+      "56": {
+        "subjects": {
+          "radicals": 0,
+          "kanji": 35,
+          "vocabulary": 95,
+          "kana_vocabulary": 0,
+          "total": 130
+        },
+        "lexical": {
+          "direct": 93,
+          "redirect": 0,
+          "normalize": 1,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 0,
+          "spelling_only": 0,
+          "no_candidate": 1,
+          "total": 95,
+          "trusted_candidates": 94
+        },
+        "kanjidic2": {
+          "total": 35,
+          "found": 35,
+          "missing": 0
+        }
+      },
+      "57": {
+        "subjects": {
+          "radicals": 2,
+          "kanji": 34,
+          "vocabulary": 97,
+          "kana_vocabulary": 0,
+          "total": 133
+        },
+        "lexical": {
+          "direct": 96,
+          "redirect": 0,
+          "normalize": 0,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 0,
+          "spelling_only": 0,
+          "no_candidate": 1,
+          "total": 97,
+          "trusted_candidates": 96
+        },
+        "kanjidic2": {
+          "total": 34,
+          "found": 34,
+          "missing": 0
+        }
+      },
+      "58": {
+        "subjects": {
+          "radicals": 0,
+          "kanji": 34,
+          "vocabulary": 84,
+          "kana_vocabulary": 0,
+          "total": 118
+        },
+        "lexical": {
+          "direct": 83,
+          "redirect": 0,
+          "normalize": 0,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 0,
+          "spelling_only": 0,
+          "no_candidate": 1,
+          "total": 84,
+          "trusted_candidates": 83
+        },
+        "kanjidic2": {
+          "total": 34,
+          "found": 34,
+          "missing": 0
+        }
+      },
+      "59": {
+        "subjects": {
+          "radicals": 1,
+          "kanji": 34,
+          "vocabulary": 80,
+          "kana_vocabulary": 0,
+          "total": 115
+        },
+        "lexical": {
+          "direct": 78,
+          "redirect": 0,
+          "normalize": 0,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 0,
+          "spelling_only": 0,
+          "no_candidate": 2,
+          "total": 80,
+          "trusted_candidates": 78
+        },
+        "kanjidic2": {
+          "total": 34,
+          "found": 34,
+          "missing": 0
+        }
+      },
+      "60": {
+        "subjects": {
+          "radicals": 0,
+          "kanji": 33,
+          "vocabulary": 78,
+          "kana_vocabulary": 0,
+          "total": 111
+        },
+        "lexical": {
+          "direct": 76,
+          "redirect": 0,
+          "normalize": 1,
+          "jmdict_variant": 0,
+          "warodai_exact": 0,
+          "reading_only": 1,
+          "spelling_only": 0,
+          "no_candidate": 0,
+          "total": 78,
+          "trusted_candidates": 77
+        },
+        "kanjidic2": {
+          "total": 33,
+          "found": 33,
+          "missing": 0
+        }
+      }
+    }
+  },
+  "kanji": {
+    "visible": 2104,
+    "kanjidic2_characters": 13108,
+    "found": 2103,
+    "missing_count": 1,
+    "missing": [
+      {
+        "id": 856,
+        "characters": "々",
+        "level": 2,
+        "meanings": [
+          "Repeater",
+          "Repetition",
+          "Reduplication",
+          "Iteration Mark"
+        ]
+      }
+    ]
+  },
+  "radicals": {
+    "visible": 491,
+    "with_characters": 476,
+    "without_characters": 15
+  },
+  "all_readings_sensitivity": {
+    "direct_primary_reading": 6564,
+    "direct_any_accepted_reading": 6565,
+    "changed_subjects": [
+      {
+        "subject_id": 9102,
+        "characters": "大輔",
+        "level": 52,
+        "primary_reading": "だいすけ",
+        "other_reading": "たいふ",
+        "primary_class": "spelling_only",
+        "sequences": [
+          2830349
+        ]
+      }
+    ]
+  },
+  "comparison_with_report": {
+    "coverage": {
+      "direct": {
+        "report": 6564,
+        "official": 6564,
+        "diff": 0
+      },
+      "redirect": {
+        "report": 6,
+        "official": 6,
+        "diff": 0
+      },
+      "normalize": {
+        "report": 191,
+        "official": 191,
+        "diff": 0
+      },
+      "jmdict_variant": {
+        "report": 8,
+        "official": 8,
+        "diff": 0
+      },
+      "warodai_exact": {
+        "report": 2,
+        "official": 2,
+        "diff": 0
+      },
+      "reading_only": {
+        "report": 10,
+        "official": 10,
+        "diff": 0
+      },
+      "spelling_only": {
+        "report": 2,
+        "official": 2,
+        "diff": 0
+      },
+      "no_candidate": {
+        "report": 53,
+        "official": 53,
+        "diff": 0
+      }
+    },
+    "totals": {
+      "report_total": 6836,
+      "official_total": 6836,
+      "diff": 0,
+      "report_trusted_candidates": 6771,
+      "official_trusted_candidates": 6771,
+      "diff_trusted_candidates": 0,
+      "report_trusted_or_weak": 6781,
+      "official_trusted_or_weak": 6781,
+      "diff_trusted_or_weak": 0,
+      "official_with_any_weak": 6783
+    },
+    "public_pages": {
+      "report_total": 9431,
+      "official_visible_total": 9431,
+      "per_level_mismatches": []
+    },
+    "per_level_coverage": {
+      "direct_mismatches": [],
+      "trusted_candidate_mismatches": []
+    },
+    "kanjidic2": {
+      "report_visible_kanji": 2104,
+      "official_visible_kanji": 2104,
+      "report_found": 2103,
+      "official_found": 2103,
+      "diff_found": 0
+    },
+    "notes": [
+      "All 8 main coverage classes match the report §6.4 exactly (diff = 0).",
+      "Per-level direct and trusted-candidate counts match report §6.5 in every level.",
+      "The report's multi-sequence side counts came from a single reading displayed on public HTML pages; official counts here use the WaniKani primary reading and can differ for that secondary statistic."
+    ]
+  }
+}

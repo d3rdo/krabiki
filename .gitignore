@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+
+# Secrets
+*.token
+token.txt
+.env
+.env.*
+*.env
+
+# Personal / account data (local only, never publish)
+/snapshots/
+/data/private/
+/private/
+/journal/
+*.sqlite
+*.sqlite3
+
+# Raw LLM / experiment results (local only)
+/raw/
+/results/
+
+# Local dictionary source archives (large; hashes are locked in sources.lock.json)
+/data/sources/

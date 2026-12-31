@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "dataset_version": "1.1.0",
+  "language": "ru",
+  "license": "CC-BY-SA-4.0",
+  "subject_count": 9431,
+  "sha256": "5b362f55b406ae6cf01c508971fc810c73220057a0928914a54ff856f3732273",
+  "dataset_file": "dataset.json",
+  "source_snapshot_at": "2026-12-30T12:20:41Z",
+  "generated_at": "2026-12-30T20:28:33Z",
+  "sources": [
+    {
+      "name": "Колобок 400k",
+      "role": "dictionary",
+      "edition": "Rich (Yomitan)",
+      "version": "v1.0.1",
+      "url": "https://github.com/ganqqwerty/jp-ru-kolobok-dictionary/releases/tag/v1.0.1",
+      "license": "CC-BY-SA-4.0",
+      "sha256": "f0e8a6d8823398401994d0c7738aee4dca83b225bf276f9b08282cafbbac68b7"
+    },
+    {
+      "name": "Jitendex",
+      "role": "upstream",
+      "version": "as included in Колобок 400k v1.0.1",
+      "url": "https://jitendex.org/",
+      "license": "CC-BY-SA-4.0"
+    },
+    {
+      "name": "EDRDG JMdict",
+      "role": "upstream",
+      "version": "created 2026-12-30",
+      "url": "https://www.edrdg.org/pub/Nihongo/JMdict_e.gz",
+      "license": "EDRDG general dictionary licence / CC-BY-SA-4.0 (designated components)",
+      "sha256": "2c0cb0f0deaae6dd70afb8d16f78ed105350ca6604f90ec35831e760372b1198"
+    },
+    {
+      "name": "EDRDG KANJIDIC2",
+      "role": "dictionary",
+      "version": "file_version 4, database_version 2026-364",
+      "url": "https://www.edrdg.org/kanjidic/kanjidic2.xml.gz",
+      "license": "EDRDG general dictionary licence / CC-BY-SA-4.0 (designated components)",
+      "sha256": "5a9e462c2f4ea3509ce43571b26b1a24a3afb364e91191a5ba86d8c38a290e47"
+    }
+  ],
+  "changelog": "Точечные исправления кандзи по итогам Yarxi-QA: 63 правки (омонимические ошибки перевода английских глоссов) — см. docs/yarxi-qa-kanji.md и CHANGELOG.md.",
+  "counts": {
+    "kana_vocabulary": 60,
+    "kanji": 2104,
+    "radical": 491,
+    "vocabulary": 6776
+  }
+}

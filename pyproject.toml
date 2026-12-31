@@ -1,0 +1,26 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "krabiki"
+version = "1.0.0"
+description = "Russian user synonyms for WaniKani — dataset and importer (unofficial)"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "krabiki contributors" }]
+requires-python = ">=3.12"
+dependencies = ["httpx>=0.27,<1"]
+
+[project.scripts]
+krabiki = "krabiki.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/krabiki"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

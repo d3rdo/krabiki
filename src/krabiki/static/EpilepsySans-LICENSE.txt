@@ -1,0 +1,7 @@
+Epilepsy Sans font — bundled for the local krabiki GUI (Latin + Cyrillic)
+Files: EpilepsySans.woff2, EpilepsySansBold.woff2 (converted from TTF)
+Author: Kreative Korporation (2011)
+Source: https://www.fontspace.com/epilepsy-sans-font-f15248
+        https://www.wfonts.com/font/epilepsy-sans
+
+License: freeware, free for personal and commercial use (per FontSpace listing).
